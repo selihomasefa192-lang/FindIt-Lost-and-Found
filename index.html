@@ -1,0 +1,502 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="FindIt is a university lost and found management system that helps students recover lost belongings.">
+
+    <title>FindIt | Smart Lost & Found Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!--  HEADER  -->
+
+    <header class="header" id="home">
+
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                <span class="logo-icon">📍</span>
+                <span>Find<span class="logo-highlight">It</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#browse">Browse Items</a></li>
+                <li><a href="#report">Report Item</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-toggle"
+                    aria-label="Switch theme">
+                    ☾
+                </button>
+
+                <a href="#report" class="login-button">Get Started</a>
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="hero-label">YOUR CAMPUS LOST & FOUND PLATFORM</span>
+
+                <h1>
+                    Lost Something?
+                    <span>Find It Here.</span>
+                </h1>
+
+                <p>
+                    Lost or found something on campus?
+                    FindIt helps students report, search and
+                    recover their belongings easily.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#browse" class="primary-button">
+                        Browse Items →
+                    </a>
+
+                    <a href="#report" class="secondary-button">
+                        + Report an Item
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img src="images/campus.jpg"
+                    alt="University campus environment">
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES -->
+
+        <section class="features">
+
+            <div class="feature-item">
+                <span class="feature-icon">🛡️</span>
+                <div>
+                    <h3>Safe & Trusted</h3>
+                    <p>A reliable campus platform.</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <span class="feature-icon">⚡</span>
+                <div>
+                    <h3>Fast & Easy</h3>
+                    <p>Report and find items quickly.</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <span class="feature-icon">🎓</span>
+                <div>
+                    <h3>Campus Focused</h3>
+                    <p>Designed for university students.</p>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <span class="feature-icon">🤝</span>
+                <div>
+                    <h3>Community Driven</h3>
+                    <p>Helping students help each other.</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!--  BROWSE ITEMS -->
+
+        <section class="browse-section" id="browse">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">EXPLORE THE CAMPUS</span>
+                    <h2>Recently Reported Items</h2>
+                    <p>Browse belongings reported by other students.</p>
+                </div>
+
+                <a href="#browse" class="view-all">View All →</a>
+            </div>
+
+
+            <!-- Search and Filters -->
+
+            <div class="search-filter">
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search for an item..."
+                    aria-label="Search items">
+
+                <select id="categoryFilter" aria-label="Filter by category">
+                    <option value="all">All Categories</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="bags">Bags</option>
+                    <option value="accessories">Accessories</option>
+                    <option value="documents">Documents</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <select id="statusFilter" aria-label="Filter by status">
+                    <option value="all">All Statuses</option>
+                    <option value="lost">Lost Items</option>
+                    <option value="found">Found Items</option>
+                </select>
+
+            </div>
+
+
+            <!-- Item Cards -->
+
+            <div class="items-grid" id="itemsGrid">
+
+                <!-- Item 1 -->
+
+                <article class="item-card"
+                    data-category="bags"
+                    data-status="found">
+
+                    <div class="item-image">
+                        <img src="images/items/backpack.jpg"
+                            alt="Black backpack">
+                        <span class="status-badge found">Found</span>
+                    </div>
+
+                    <div class="item-info">
+                        <h3>Black Backpack</h3>
+                        <p>Black student backpack with several books.</p>
+
+                        <div class="item-location">
+                            <span>📍 Library</span>
+                            <span>🕒 2 hours ago</span>
+                        </div>
+
+                        <button class="details-button"
+                            data-item="Black Backpack">
+                            View Details →
+                        </button>
+                    </div>
+
+                </article>
+
+
+                <!-- Item 2 -->
+
+                <article class="item-card"
+                    data-category="electronics"
+                    data-status="lost">
+
+                    <div class="item-image">
+                        <img src="images/items/phone.jpg"
+                            alt="Black smartphone">
+                        <span class="status-badge lost">Lost</span>
+                    </div>
+
+                    <div class="item-info">
+                        <h3>Black Smartphone</h3>
+                        <p>Black smartphone with a protective case.</p>
+
+                        <div class="item-location">
+                            <span>📍 Main Hall</span>
+                            <span>🕒 3 hours ago</span>
+                        </div>
+
+                        <button class="details-button"
+                            data-item="Black Smartphone">
+                            View Details →
+                        </button>
+                    </div>
+
+                </article>
+
+
+                <!-- Item 3 -->
+
+                <article class="item-card"
+                    data-category="accessories"
+                    data-status="found">
+
+                    <div class="item-image">
+                        <img src="images/items/sunglasses.jpg"
+                            alt="Black sunglasses">
+                        <span class="status-badge found">Found</span>
+                    </div>
+
+                    <div class="item-info">
+                        <h3>Black Sunglasses</h3>
+                        <p>Pair of black sunglasses in good condition.</p>
+
+                        <div class="item-location">
+                            <span>📍 Cafeteria</span>
+                            <span>🕒 4 hours ago</span>
+                        </div>
+
+                        <button class="details-button"
+                            data-item="Black Sunglasses">
+                            View Details →
+                        </button>
+                    </div>
+
+                </article>
+
+
+                <!-- Item 4 -->
+
+                <article class="item-card"
+                    data-category="accessories"
+                    data-status="lost">
+
+                    <div class="item-image">
+                        <img src="images/items/wallet.jpg"
+                            alt="Brown leather wallet">
+                        <span class="status-badge lost">Lost</span>
+                    </div>
+
+                    <div class="item-info">
+                        <h3>Leather Wallet</h3>
+                        <p>Brown leather wallet containing personal cards.</p>
+
+                        <div class="item-location">
+                            <span>📍 Dormitory</span>
+                            <span>🕒 Yesterday</span>
+                        </div>
+
+                        <button class="details-button"
+                            data-item="Leather Wallet">
+                            View Details →
+                        </button>
+                    </div>
+
+                </article>
+
+
+                <!-- Item 5 -->
+
+                <article class="item-card"
+                    data-category="other"
+                    data-status="found">
+
+                    <div class="item-image">
+                        <img src="images/items/keys.jpg"
+                            alt="Set of keys">
+                        <span class="status-badge found">Found</span>
+                    </div>
+
+                    <div class="item-info">
+                        <h3>Set of Keys</h3>
+                        <p>A set of keys with a small keychain.</p>
+
+                        <div class="item-location">
+                            <span>📍 Sports Center</span>
+                            <span>🕒 Yesterday</span>
+                        </div>
+
+                        <button class="details-button"
+                            data-item="Set of Keys">
+                            View Details →
+                        </button>
+                    </div>
+
+                </article>
+
+
+                <!-- Item 6 -->
+
+                <article class="item-card"
+                    data-category="documents"
+                    data-status="lost">
+
+                    <div class="item-image">
+                        <img src="images/items/student-id.jpg"
+                            alt="Student identification card">
+                        <span class="status-badge lost">Lost</span>
+                    </div>
+
+                    <div class="item-info">
+                        <h3>Student ID Card</h3>
+                        <p>Student identification card in a clear cover.</p>
+
+                        <div class="item-location">
+                            <span>📍 Classroom Block</span>
+                            <span>🕒 2 days ago</span>
+                        </div>
+
+                        <button class="details-button"
+                            data-item="Student ID Card">
+                            View Details →
+                        </button>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p id="emptyMessage" class="empty-message" hidden>
+                No items found. Try changing your search or filters.
+            </p>
+
+        </section>
+
+
+        <!-- REPORT SECTION -->
+
+        <section class="report-section" id="report">
+
+            <div class="report-content">
+
+                <span class="section-label">MAKE A DIFFERENCE</span>
+
+                <h2>Have You Lost or Found Something?</h2>
+
+                <p>
+                    Help someone recover their belongings.
+                    Submit a report and let the campus community know.
+                </p>
+
+                <div class="report-buttons">
+                    <button class="primary-button" id="reportLost">
+                        Report Lost Item
+                    </button>
+
+                    <button class="secondary-button" id="reportFound">
+                        Report Found Item
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+
+        <section class="about-section" id="about">
+
+            <div class="about-content">
+
+                <span class="section-label">ABOUT OUR PLATFORM</span>
+
+                <h2>Making Lost Items Easier to Find</h2>
+
+                <p>
+                    FindIt is a campus-focused lost and found
+                    management platform designed to connect
+                    students who have lost belongings with
+                    people who have found them.
+                </p>
+
+                <p>
+                    Instead of depending only on word of mouth,
+                    students can use one organized platform to
+                    report, search and recover lost belongings.
+                </p>
+
+            </div>
+
+            <div class="about-image">
+                <img src="images/campus.jpg"
+                    alt="University campus">
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+
+        <section class="contact-section" id="contact">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">GET IN TOUCH</span>
+                    <h2>Contact FindIt</h2>
+                    <p>Have a question or suggestion? We'd like to hear from you.</p>
+                </div>
+            </div>
+
+            <div class="contact-content">
+
+                <div class="contact-item">
+                    <span>📧</span>
+                    <div>
+                        <h3>Email</h3>
+                        <p>bdufinders@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span>🎓</span>
+                    <div>
+                        <h3>Location</h3>
+                        <p>Bahir Dar University, Ethiopia</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <a href="#home" class="logo">
+                📍 Find<span class="logo-highlight">It</span>
+            </a>
+
+            <p>Find what you lost. Help others find theirs.</p>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#browse">Browse</a>
+                <a href="#report">Report</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 FindIt. All rights reserved.</p>
+            <p>Smart Lost & Found Management System</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>

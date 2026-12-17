@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FindIt | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
+
+    <script src="admin.js" defer></script>
+</head>
+
+<body class="admin-page">
+
+    <!-- HEADER -->
+
+    <header class="admin-header">
+
+        <div class="admin-navbar">
+
+            <a href="index.html" class="logo">
+                Find<span>It</span>
+            </a>
+
+            <div class="admin-header-right">
+
+                <span class="admin-label">
+                    Administrator
+                </span>
+
+                <a href="index.html" class="back-home">
+                    Back to Website
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- DASHBOARD -->
+
+    <main class="admin-container">
+
+        <!-- PAGE TITLE -->
+
+        <section class="dashboard-heading">
+
+            <div>
+                <p class="dashboard-subtitle">
+                    MANAGEMENT PANEL
+                </p>
+
+                <h1>Admin Dashboard</h1>
+
+                <p class="dashboard-description">
+                    Manage lost and found reports submitted by university students.
+                </p>
+            </div>
+
+            <div class="dashboard-date" id="currentDate">
+            </div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+
+        <section class="statistics-grid">
+
+            <div class="stat-card">
+
+                <div class="stat-icon total-icon">
+                    <span>▦</span>
+                </div>
+
+                <div>
+                    <p>Total Reports</p>
+                    <h2 id="totalReports">0</h2>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon lost-icon">
+                    <span>!</span>
+                </div>
+
+                <div>
+                    <p>Lost Items</p>
+                    <h2 id="lostReports">0</h2>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon found-icon">
+                    <span>✓</span>
+                </div>
+
+                <div>
+                    <p>Found Items</p>
+                    <h2 id="foundReports">0</h2>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon pending-icon">
+                    <span>◷</span>
+                </div>
+
+                <div>
+                    <p>Pending Review</p>
+                    <h2 id="pendingReports">0</h2>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- REPORT MANAGEMENT -->
+
+        <section class="management-section">
+
+            <div class="management-heading">
+
+                <div>
+                    <h2>Recent Reports</h2>
+
+                    <p>
+                        Review and manage submitted lost and found items.
+                    </p>
+                </div>
+
+                <button class="refresh-btn" id="refreshReports">
+                    ↻ Refresh
+                </button>
+
+            </div>
+
+
+            <!-- SEARCH AND FILTER -->
+
+            <div class="admin-filters">
+
+                <input
+                    type="search"
+                    id="adminSearch"
+                    placeholder="Search for an item..."
+                >
+
+                <select id="adminStatusFilter">
+
+                    <option value="all">All Reports</option>
+                    <option value="pending">Pending Review</option>
+                    <option value="approved">Approved</option>
+                    <option value="rejected">Rejected</option>
+
+                </select>
+
+                <select id="adminTypeFilter">
+
+                    <option value="all">All Types</option>
+                    <option value="lost">Lost Items</option>
+                    <option value="found">Found Items</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- REPORT TABLE -->
+
+            <div class="table-container">
+
+                <table class="reports-table">
+
+                    <thead>
+
+                        <tr>
+                            <th>Item</th>
+                            <th>Category</th>
+                            <th>Type</th>
+                            <th>Location</th>
+                            <th>Review Status</th>
+                            <th>Actions</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="reportsTableBody">
+
+                        <!-- JavaScript loads reports here -->
+
+                    </tbody>
+
+                </table>
+
+                <div class="no-reports" id="noReports">
+                    <h3>No reports found</h3>
+                    <p>Submitted reports will appear here.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMATION -->
+
+        <section class="admin-notice">
+
+            <div>
+                <h3>Administration Notice</h3>
+
+                <p>
+                    Review each report carefully before approving it.
+                    Verify item information before changing its review status.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="admin-footer">
+
+        <p>
+            &copy; 2026 FindIt - Lost & Found Management System
+        </p>
+
+        <p>
+            Bahir Dar University
+        </p>
+
+    </footer>
+
+</body>
+</html>
